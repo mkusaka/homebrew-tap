@@ -1,7 +1,7 @@
 cask "gain" do
   # Source of truth: mkusaka/gain packaging/homebrew/gain.rb. Its release.yml fills in version and
   # each sha256 (the line after its url) and pushes this file to the tap; edits made in the tap are overwritten.
-  version "0.7.2"
+  version "0.7.3"
 
   name "gain"
   desc "Run gh with a GitHub App installation token from a passphrase-locked agent"
@@ -14,7 +14,7 @@ cask "gain" do
   # The vault (~/.local/share/gain) is deliberately kept: it is the only copy of the App keys.
   on_macos do
     url "https://github.com/mkusaka/gain/releases/download/v#{version}/gain-#{version}-darwin-universal.tar.gz"
-    sha256 "82eaee63901054cd76eaaa778f9e03376dca155d3faec772c57dd38d453a4007"
+    sha256 "a205339592b9e357b4e8f7f22eae55edf9f3752ae6b07549af723904896e0d57"
 
     app "Gain.app"
     binary "#{appdir}/Gain.app/Contents/Helpers/gain"
@@ -46,11 +46,11 @@ cask "gain" do
   on_linux do
     on_intel do
       url "https://github.com/mkusaka/gain/releases/download/v#{version}/gain-#{version}-linux-x86_64.tar.gz"
-      sha256 "41c2dc7f74096f988622860f75ca8c2e1c6d478cb3eda46ee2f2eab6118b635e"
+      sha256 "4405334461ce6add2c6e4810d3f84dd88af8983d530798703c40725af5cb90ba"
     end
     on_arm do
       url "https://github.com/mkusaka/gain/releases/download/v#{version}/gain-#{version}-linux-aarch64.tar.gz"
-      sha256 "0f9a4bdc2f7470a950c5052520a406336db972c9ea6609bda19c3dd990347fef"
+      sha256 "0deee6207ab4cde3a1de61b882040254b85248a3d73a5ee982bdc4f61fb2816f"
     end
 
     binary "gain"
