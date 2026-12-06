@@ -1,28 +1,28 @@
 class Gtok < Formula
   desc "Transparent Git wrapper with pre/post hooks and operation normalization"
   homepage "https://github.com/mkusaka/gtok"
-  version "0.0.2"
+  version "0.0.4"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mkusaka/gtok/releases/download/v0.0.2/gtok_0.0.2_darwin_arm64.tar.gz"
-      sha256 "c5e97da378c39b88195345634fdb7df0cfd3e3c9fc191cf50b5eab2fe75c127c"
+      url "https://github.com/mkusaka/gtok/releases/download/v0.0.4/gtok_0.0.4_darwin_arm64.tar.gz"
+      sha256 "e613d46c83e120314b1ae039c01aa03b6ca4d4512f2742a1962aa601f20f782d"
     else
-      url "https://github.com/mkusaka/gtok/releases/download/v0.0.2/gtok_0.0.2_darwin_amd64.tar.gz"
-      sha256 "40b5a34ddc22d3353486361e34f1c74a73f0412ebcf980dbc2cdb0e37fee9ed1"
+      url "https://github.com/mkusaka/gtok/releases/download/v0.0.4/gtok_0.0.4_darwin_amd64.tar.gz"
+      sha256 "a03495f19b0e096f5c76cc184f427b55e94f44d5eb5c9f539614f1b600a65f9e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mkusaka/gtok/releases/download/v0.0.2/gtok_0.0.2_linux_arm64.tar.gz"
-      sha256 "bec10b577cbc4d51284e713349bd790762882bafd9c9cf3949a27650c57fbd09"
+      url "https://github.com/mkusaka/gtok/releases/download/v0.0.4/gtok_0.0.4_linux_arm64.tar.gz"
+      sha256 "22dcd99afeafdb773939a753d0ae71f172a80573424dc316fcef7ecdbe846fdf"
     else
-      url "https://github.com/mkusaka/gtok/releases/download/v0.0.2/gtok_0.0.2_linux_amd64.tar.gz"
-      sha256 "b4d315b3416c76a3dd3da66d98cb6e95165e128ec84c96878ba1dc9c14b62af2"
+      url "https://github.com/mkusaka/gtok/releases/download/v0.0.4/gtok_0.0.4_linux_amd64.tar.gz"
+      sha256 "fa418d89304244861a3b064084148d8e46750a6321a2f7f35f2235b0b7cabcef"
     end
   end
 
