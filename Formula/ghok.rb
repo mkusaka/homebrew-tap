@@ -1,28 +1,28 @@
 class Ghok < Formula
   desc "Transparent GitHub CLI wrapper with pre/post hooks and operation normalization"
   homepage "https://github.com/mkusaka/ghok"
-  version "0.0.33"
+  version "0.0.34"
   license "MIT"
 
   depends_on "gh"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mkusaka/ghok/releases/download/v0.0.33/ghok_darwin_arm64.tar.gz"
-      sha256 "d75f80a00de00dcafdb5e0b90059451b0adbb8efc2b08d2fc3cf11716df91df2"
+      url "https://github.com/mkusaka/ghok/releases/download/v0.0.34/ghok_darwin_arm64.tar.gz"
+      sha256 "162e44595de651c5c0256319cedd3d386399684785c877a241c95ca1d3270871"
     else
-      url "https://github.com/mkusaka/ghok/releases/download/v0.0.33/ghok_darwin_amd64.tar.gz"
-      sha256 "8f094529bf99e0dba0dcb55acbbc25da43ecd70faba50c1b4c11363296499d12"
+      url "https://github.com/mkusaka/ghok/releases/download/v0.0.34/ghok_darwin_amd64.tar.gz"
+      sha256 "ba2e16ce49c308cf18df2834960211cca62b800ae749b5de69e15217f195d76c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mkusaka/ghok/releases/download/v0.0.33/ghok_linux_arm64.tar.gz"
-      sha256 "e9b2d2c04aa2f8786fdebb73a2703adc9bf6b6b9c75fecb37163e203559d2259"
+      url "https://github.com/mkusaka/ghok/releases/download/v0.0.34/ghok_linux_arm64.tar.gz"
+      sha256 "9bc7c7f8c9d29d5aabcb43f7b2685e376cf846ef5cf45b5b7fc6abf2a9430e37"
     else
-      url "https://github.com/mkusaka/ghok/releases/download/v0.0.33/ghok_linux_amd64.tar.gz"
-      sha256 "922aa22f1312f3d52d8aa3070f091346e7eeaec0e3d4ca80f04372636f05d7ee"
+      url "https://github.com/mkusaka/ghok/releases/download/v0.0.34/ghok_linux_amd64.tar.gz"
+      sha256 "517890c5f95e95d4aa40544b1a4253ceabdd5019a835703e835677c2dc4dd4f9"
     end
   end
 
