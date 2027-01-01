@@ -19,6 +19,7 @@ brew tap mkusaka/tap
 | `gtk` | BYO-credentials Google Tasks CLI |
 | `it2ag` | iTerm2 agent monitor for Claude Code and Codex |
 | `pbm` | Deterministic macOS desktop automation CLI and MCP server |
+| `rhq` | Clone and find Git repositories in a ghq-compatible directory tree |
 | `tk` | Standalone Rust CLI for persistent structured task lists |
 | `xfer` | Prepare a bounded session handoff for another coding agent |
 
@@ -32,6 +33,7 @@ brew install mkusaka/tap/ghok
 brew install mkusaka/tap/gtk
 brew install mkusaka/tap/it2ag
 brew install mkusaka/tap/pbm
+brew install mkusaka/tap/rhq
 brew install mkusaka/tap/tk
 brew install mkusaka/tap/xfer
 ```
@@ -81,6 +83,7 @@ brew uninstall ghok
 brew uninstall gtk
 brew uninstall it2ag
 brew uninstall pbm
+brew uninstall rhq
 brew uninstall tk
 brew uninstall xfer
 brew uninstall --cask cmod
