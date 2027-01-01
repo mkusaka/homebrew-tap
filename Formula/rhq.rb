@@ -1,15 +1,15 @@
 class Rhq < Formula
   desc "Clone and find Git repositories in a ghq-compatible directory tree"
   homepage "https://github.com/mkusaka/rhq"
-  url "https://github.com/mkusaka/rhq/releases/download/v0.0.4/rhq-0.0.4.tar.gz"
-  version "0.0.4"
-  sha256 "d96cdd7a78bd2902fa92b4faa23024189decc63b268027c0e8d400fcf9aa43dd"
+  url "https://github.com/mkusaka/rhq/releases/download/v0.0.6/rhq-0.0.6.tar.gz"
+  version "0.0.6"
+  sha256 "e5c6d9dad1bba6e116df433f5afc0454456aab69a82857318ffeed8dbabc5338"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/mkusaka/rhq/releases/download/v0.0.4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "35a59744c2a5be2e14cc64cf4a585699c25539c2ba9e5948079705b31af93b4f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "20b965d3cc6dad49e4eb7961355d183d7fcace1eca554400c2b596f639c050b3"
+    root_url "https://github.com/mkusaka/rhq/releases/download/v0.0.6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "b02157a3f2557b5fc08fca68e59aab089d3bad18be9245ea7534d14f0d49e44b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "cc59df6cf368a5be8fa9aaf3b08cd87c005e4bafa795536f74f28fc44ffada6f"
   end
 
   depends_on "rust" => :build
